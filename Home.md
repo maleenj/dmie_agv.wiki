@@ -1,6 +1,6 @@
 Welcome to the dmie_agv wiki!
 
-## INSTALL PREREQUISITES
+## Install Prerequisites
 
 Ubuntu 20.04
 
@@ -43,7 +43,7 @@ git clone https://github.com/aws-robotics/aws-robomaker-small-warehouse-world.gi
 cd ..
 catkin_make
 ```
-## INSTALL DMIE_AGV PACKAGE
+## Install dmie_agv Package
 
 ```
 cd ~/catkin_ws/src/
