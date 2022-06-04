@@ -1,6 +1,6 @@
 This page describes how to run the DMIE_AGV simulation and use it to map and localise.
 
-See Installation Prerequisites page first and then follow the below instructions
+See [Installation Prerequisites](https://github.com/maleenj/dmie_agv/wiki#install-prerequisites) page first and then follow the below instructions
 
 ## Launching The Simulation
 
