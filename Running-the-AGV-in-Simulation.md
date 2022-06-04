@@ -36,19 +36,22 @@ Use teleop to map environment
 rosrun map_server map_saver -f NAMEOFMAP
 ```
 
-This will generate two files (NAMEOFMAP.pgm and NAMEOFMAP.yaml). Copy and paste the map files into the folder /dmie_agv/dmie_agv_main/maps/
+This will generate two files (NAMEOFMAP.pgm and NAMEOFMAP.yaml). 
 
+Copy and paste the map files into the folder /dmie_agv/dmie_agv_main/maps/
 
 ## Localisation
 
-7. Tell AMCL the location of your map. Open the file: /dmie_agv/dmie_agv_main/launch/amcl_agv.launch
+7. Close all running nodes using ctrl + c. Then Repeat steps 1 to 4 to launch the simulation again.
+
+8. Tell AMCL the location of your map. Open the file: /dmie_agv/dmie_agv_main/launch/amcl_agv.launch
    
 Change Line 08
 ```
 <arg name="map_file" default="~/catkin_ws/src/dmie_agv_main/maps/NAMEOFMAP.yaml"/>
 ```
 
-8. Launch AMCL
+9. Launch AMCL
 
 ```
 roslaunch dmie_agv_main amcl_agv.launch
