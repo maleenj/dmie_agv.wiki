@@ -42,11 +42,11 @@ This will generate two files (NAMEOFMAP.pgm and NAMEOFMAP.yaml). Copy and paste 
 ## Localisation
 
 7. Tell AMCL the location of your map. Open the file: /dmie_agv/dmie_agv_main/launch/amcl_agv.launch
-
+   
 Change Line 08
-
+```
 <arg name="map_file" default="~/catkin_ws/src/dmie_agv_main/maps/NAMEOFMAP.yaml"/>
-
+```
 
 8. Launch AMCL
 
